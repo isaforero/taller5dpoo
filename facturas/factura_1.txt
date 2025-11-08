@@ -1,0 +1,11 @@
+Pedido #1
+Cliente: Luis
+Direccion: Calle 1
+
+Items:
+corral
+            14000
+
+Neto: 14000
+IVA (19%): 2660
+Total: 16660
